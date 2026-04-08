@@ -1,0 +1,5 @@
+{
+  "name": "Math Ninja: Zen Digital",
+  "description": "A modern 3D math slicing game using Three.js and MediaPipe hand tracking. Solve equations by slicing the correct fruits in an augmented reality dojo.",
+  "requestFramePermissions": ["camera"]
+}
